@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+*.egg-info/
+.tox/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.Trashes
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+!.env.example # Keep .env.example
+
+# Data
+data/generated_avatars/
+data/processed/
+data/raw/uploaded_images/
+logs/
+models/checkpoints/
+models/trained/
